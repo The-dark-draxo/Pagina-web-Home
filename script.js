@@ -1,0 +1,1 @@
+console.log("IMAGEN HOME funcionando correctamente");
